@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (download from Kaggle, see README)
+Ps_Sales.csv
+data/
+
+# Environment and OS files
+.env
+.DS_Store
